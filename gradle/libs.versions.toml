@@ -6,7 +6,7 @@ adventure = "4.26.1"
 
 [plugins]
 shadow = { id = "com.gradleup.shadow", version = "9.6.1" }
-quark = { id = "org.bxteam.quark", version = "2.0.0" }
+quark = { id = "org.bxteam.quark", version = "2.1.0" }
 
 [libraries]
 paper = { module = "com.destroystokyo.paper:paper-api", version = "1.16.5-R0.1-SNAPSHOT" }
